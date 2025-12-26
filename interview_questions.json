@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Please explain Python list comprehensions. Also, what are the advantages compared to proper for loops?",
+      "topic": "Python Basics"
+    },
+    {
+      "id": "q2",
+      "text": "Please explain database normalization. What are the differences between First Normal Form (1NF), Second Normal Form (2NF), and Third Normal Form (3NF)?",
+      "topic": "Database"
+    },
+    {
+      "id": "q3",
+      "text": "Please explain the design principles of RESTful APIs. How should HTTP methods (GET, POST, PUT, DELETE) be used properly?",
+      "topic": "Web API"
+    },
+    {
+      "id": "q4",
+      "text": "Please explain the difference between time complexity O(n) and O(n^2) with concrete examples.",
+      "topic": "Algorithms"
+    },
+    {
+      "id": "q5",
+      "text": "Please explain Git branch strategies. What is Git Flow?",
+      "topic": "Version Control"
+    },
+    {
+      "id": "q6",
+      "text": "What is asynchronous processing? Please explain Python's async/await.",
+      "topic": "Python Advanced"
+    },
+    {
+      "id": "q7",
+      "text": "Please explain the MVC architecture pattern. What are the roles of each component?",
+      "topic": "Software Design"
+    },
+    {
+      "id": "q8",
+      "text": "What is unit testing? What are the benefits of Test-Driven Development (TDD)?",
+      "topic": "Testing"
+    },
+    {
+      "id": "q9",
+      "text": "Please explain Docker and Docker containers. What is the difference from virtual machines?",
+      "topic": "Infrastructure"
+    },
+    {
+      "id": "q10",
+      "text": "From a security perspective, what points should be noted when implementing user authentication?",
+      "topic": "Security"
+    }
+  ]
+}
